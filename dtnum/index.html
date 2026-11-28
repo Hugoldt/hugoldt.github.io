@@ -303,9 +303,9 @@ const P = {
     looking:"Je cherche une alternance de chef de projet IT ou PMO de 32 mois à partir de janvier 2027, au rythme de 3 semaines en entreprise et 1 semaine à l'école. Je prépare un Master of Science (Bac+5).",
     intro:"Pendant mon stage de quatre mois au Ministère de l'Intérieur (DTNUM), j'ai piloté des missions de bout en bout, du cadrage (besoin, périmètre, planning) jusqu'à la livraison du rapport, en coordonnant les échanges avec les équipes projet et techniques. J'ai mené des campagnes de tests et de recette, dont une sur l'application de vote des élections municipales, suivi la résolution d'un incident de production et restitué mes résultats à des interlocuteurs techniques comme métier.",
     motiv:"Ce qui me motive : faire avancer des projets IT en faisant le lien entre la technique, le métier et les utilisateurs, et rendre leur pilotage clair grâce à un bon suivi, des KPI et des comptes rendus utiles. Je suis organisé, rigoureux et à l'aise à l'oral, en français comme en anglais (TOEIC 850)." },
-  dtnum: { headline:'Performance & sécurité applicative', cvs:['cyber'],
-    looking:"Je cherche une alternance de 32 mois à partir de janvier 2027, au rythme de 3 semaines en entreprise et 1 semaine à l'école. Je prépare un Master of Science (Bac+5).",
-    intro:"Pendant mon stage de quatre mois au Ministère de l'Intérieur (DTNUM), au Bureau de la performance et de la sécurité applicative, j'ai mené des campagnes de tests de charge, dont une sur l'application de vote des élections municipales, diagnostiqué un incident de performance sous Dynatrace, participé à un test d'intrusion web et appuyé des audits d'accessibilité RGAA. J'y ai appris la rigueur, la discrétion qu'impose ce type d'environnement, et l'importance d'expliquer clairement ses résultats aux équipes.",
+  dtnum: { headline:'Sécurité applicative', cvs:['cyber'],
+    looking:"Je cherche une alternance en sécurité applicative de 32 mois à partir de janvier 2027, au rythme de 3 semaines en entreprise et 1 semaine à l'école. Je prépare un Master of Science (Bac+5).",
+    intro:"Pendant mon stage de quatre mois au Ministère de l'Intérieur (DTNUM), au Bureau de la performance et de la sécurité applicative, j'ai participé à un test d'intrusion web, mené des campagnes de tests de charge, dont une sur l'application de vote des élections municipales, diagnostiqué un incident de performance sous Dynatrace et appuyé des audits d'accessibilité RGAA. J'y ai appris la rigueur, la discrétion qu'impose ce type d'environnement, et l'importance d'expliquer clairement ses résultats aux équipes.",
     motiv:"Ce qui me motive : m'assurer qu'une application tient la charge, qu'elle est sûre et que tout le monde peut l'utiliser, avant qu'elle arrive chez les usagers. Je suis attaché au service public et à la souveraineté numérique, et je souhaite poursuivre dans cette voie. Je suis rigoureux, discret et autonome." },
 }[PROFILE];
 // Toutes les compétences, dans chaque version : seul l'ordre change selon le poste visé
@@ -332,7 +332,7 @@ const SKILLS = {
   produit: ['produit','methodes','ia','projet','data','savoir','perf','dev','cyber','outils','langues'],
   integration: ['tests','dev','perf','ia','projet','pilotage','methodes','cyber','data','outils','savoir','langues'],
   pmo: ['projet','pilotage','tests','produit','methodes','perf','cyber','data','dev','ia','outils','savoir','langues'],
-  dtnum: ['perf','cyber','tests','projet','pilotage','dev','data','ia','methodes','produit','outils','savoir','langues'],
+  dtnum: ['cyber','perf','tests','projet','pilotage','dev','data','ia','methodes','produit','outils','savoir','langues'],
 }[PROFILE].map(k => ALL_SKILLS[k]);
 const DTNUM_POINTS = {
   cyber: [
@@ -372,9 +372,9 @@ DTNUM_POINTS.pmo = [
   "Sécurité applicative : participation à un test d'intrusion web (Burp Suite, sqlmap), observation d'un audit serveur.",
   "Documentation et restitution : audits RGAA 4.1 (106 critères), rédaction des rapports et recommandations, présentation aux parties prenantes."];
 DTNUM_POINTS.dtnum = [
+  "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (cartographie, Repeater, Intruder) : énumération de comptes, contournement de filtre d'upload, recherche d'injections SQL avec sqlmap, contrôle des en-têtes de sécurité HTTP. Observation d'un audit de configuration serveur.",
   "Tests de charge : conception et scripting de scénarios sous LoadRunner VuGen, préparation et exécution de 2 campagnes de tests, dont une sur l'application de vote des élections municipales.",
   "Observabilité et diagnostic : analyse des indicateurs Dynatrace (temps de réponse, CPU, RAM), diagnostic d'une saturation ayant conduit au redimensionnement du serveur, vérification des résultats après mise en production.",
-  "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (cartographie, Repeater, Intruder) : énumération de comptes, contournement de filtre d'upload, recherche d'injections SQL avec sqlmap, contrôle des en-têtes de sécurité HTTP. Observation d'un audit de configuration serveur.",
   "Accessibilité : appui aux audits RGAA 4.1 (106 critères), contrôle critère par critère et rédaction des constats.",
   "Pilotage et restitution : missions suivies du cadrage (périmètre, planning) à la livraison du rapport, restitution des résultats et des recommandations aux équipes projet."];
 DTNUM_POINTS.general = [DTNUM_POINTS.retail[0], DTNUM_POINTS.retail[1], DTNUM_POINTS.retail[2], "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (énumération de comptes, contournement de filtre d'upload, injections SQL avec sqlmap).", DTNUM_POINTS.cyber[3]];
