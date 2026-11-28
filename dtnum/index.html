@@ -336,7 +336,7 @@ const SKILLS = {
 }[PROFILE].map(k => ALL_SKILLS[k]);
 const DTNUM_POINTS = {
   cyber: [
-    "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (cartographie, Repeater, Intruder) : énumération de comptes, contournement de filtre d'upload, recherche d'injections SQL avec sqlmap, contrôle des en-têtes de sécurité HTTP.",
+    "Sécurité applicative : participation à un test d'intrusion web (Burp Suite) et observation d'un audit de configuration serveur.",
     "Tests de charge : scripting de scénarios sous LoadRunner VuGen et 2 campagnes de tests, dont une sur l'application de vote des élections municipales.",
     "Observabilité : diagnostic via Dynatrace d'une saturation CPU/RAM, qui a conduit au redimensionnement du serveur.",
     "Accessibilité : appui aux audits RGAA 4.1 (106 critères) et rédaction des constats.",
@@ -372,12 +372,12 @@ DTNUM_POINTS.pmo = [
   "Sécurité applicative : participation à un test d'intrusion web (Burp Suite, sqlmap), observation d'un audit serveur.",
   "Documentation et restitution : audits RGAA 4.1 (106 critères), rédaction des rapports et recommandations, présentation aux parties prenantes."];
 DTNUM_POINTS.dtnum = [
-  "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (cartographie, Repeater, Intruder) : énumération de comptes, contournement de filtre d'upload, recherche d'injections SQL avec sqlmap, contrôle des en-têtes de sécurité HTTP. Observation d'un audit de configuration serveur.",
+  "Sécurité applicative : participation à un test d'intrusion web (Burp Suite) et observation d'un audit de configuration serveur, avec rédaction des constats et des recommandations.",
   "Tests de charge : conception et scripting de scénarios sous LoadRunner VuGen, préparation et exécution de 2 campagnes de tests, dont une sur l'application de vote des élections municipales.",
   "Observabilité et diagnostic : analyse des indicateurs Dynatrace (temps de réponse, CPU, RAM), diagnostic d'une saturation ayant conduit au redimensionnement du serveur, vérification des résultats après mise en production.",
   "Accessibilité : appui aux audits RGAA 4.1 (106 critères), contrôle critère par critère et rédaction des constats.",
   "Pilotage et restitution : missions suivies du cadrage (périmètre, planning) à la livraison du rapport, restitution des résultats et des recommandations aux équipes projet."];
-DTNUM_POINTS.general = [DTNUM_POINTS.retail[0], DTNUM_POINTS.retail[1], DTNUM_POINTS.retail[2], "Sécurité applicative : participation à un test d'intrusion web sous Burp Suite (énumération de comptes, contournement de filtre d'upload, injections SQL avec sqlmap).", DTNUM_POINTS.cyber[3]];
+DTNUM_POINTS.general = [DTNUM_POINTS.retail[0], DTNUM_POINTS.retail[1], DTNUM_POINTS.retail[2], "Sécurité applicative : participation à un test d'intrusion web (Burp Suite) et observation d'un audit de configuration serveur.", DTNUM_POINTS.cyber[3]];
 const EXPERIENCES = [
   { role:'Stagiaire Performance & Sécurité applicative', org:"Ministère de l'Intérieur, DTNUM (Bureau de la performance et de la sécurité applicative), Paris", date:'Mars 2026 – Juin 2026', points:DTNUM_POINTS[PROFILE] },
   { role: (PROFILE === 'pmo' || PROFILE === 'dtnum') ? 'Équipier polyvalent (temps partiel, en parallèle des études)' : 'Équipier polyvalent', org:"McDonald's, Charenton-le-Pont", date:'Déc. 2025 – Avr. 2026', points:[ PROFILE === 'cyber'
